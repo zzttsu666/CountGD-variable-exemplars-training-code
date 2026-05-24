@@ -1,0 +1,39 @@
+# Training outputs & checkpoints (weights)
+gdino_train*/
+gdino_test*/
+debug/
+checkpoints/*
+!checkpoints/README.md
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+
+# Logs & runtime artifacts
+*.log
+log.txt
+logits.npy
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local env
+.env
+.venv/
+venv/

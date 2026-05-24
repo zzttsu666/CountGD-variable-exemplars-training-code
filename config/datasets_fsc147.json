@@ -1,0 +1,18 @@
+{
+  "train": [
+    {
+      "root": "/miaoqing/zzt/train_59/images",
+      "anno": "/miaoqing/zzt/train_59/output_odvg_filtered.jsonl",
+      "label_map": "/miaoqing/zzt/original_countGD_training_code/new/data/fsc147_gdino/fsc147_odvg/train_label_map.json",
+      "dataset_mode": "odvg"
+    }
+  ],
+  "val": [
+    {
+      "root": "/miaoqing/zzt/test830/images",
+      "anno": "/miaoqing/zzt/test830/annotations/merged_final.json",
+      "label_map": "/miaoqing/zzt/original_countGD_training_code/new/data/fsc147_gdino/fsc147_odvg/val_label_map.json",
+      "dataset_mode": "coco"
+    }
+  ]
+}
